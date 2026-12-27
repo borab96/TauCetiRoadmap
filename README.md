@@ -1,20 +1,19 @@
-# Research notes by Bora Basa
+# Tau Ceti Roadmap · Bora Basa’s research drafts
 
-**26 December 2026 · `drafts`** · [Implementation notes](https://github.com/borab96/TauCeti/tree/research#implementation-notes-by-bora-basa) · [Full roadmap](TauCetiRoadmap/LatticeConformalNets/README.md) · [Lean prototype](TauCetiRoadmap/LatticeConformalNets/Suggested.lean)
+I use the `drafts` branch to plan Lean formalizations in mathematical physics. The
+[companion library](https://github.com/borab96/TauCeti/tree/research) tracks what
+I’ve implemented.
 
-## Lattice conformal nets · Layer 0
+## Research projects
 
-How much of the charge spectrum and exchange law can we establish before Hilbert space completion? The prototype gives the vacuum grade count for any positive definite even integral lattice. The next goal is to make the construction independent of coordinates and phase choices.
+- **[Lattice conformal nets](TauCetiRoadmap/LatticeConformalNets/README.md)** — What can
+  a lattice tell us about a quantum field theory on the circle? The aim is to construct
+  the theory in Lean and test whether its algebras of observables determine the vacuum.
+  The [Lean prototype](TauCetiRoadmap/LatticeConformalNets/Suggested.lean) counts the
+  combinations of charges and oscillators at each energy.
 
-| Priority | Question | First test |
-| --- | --- | --- |
-| 1 · Charge conventions | Can we use the existing real model, dual and discriminant form throughout, with the same pairing under isometries and orthogonal sums? | In rank one with squared length $2m>0$, recover a cyclic group of order $2m$ and generator value $1/(4m)$. |
-| 2 · Signs | How does the ordered matrix sign change when we include the half-diagonal, change basis or transpose the charge shifts? | The two orders of adjacent simple roots in A₂ give opposite signs. |
-| 3 · Coset energies | Can we index each dual coset by its true minimum energy and nonnegative integral offsets, independently of the representative? | The nontrivial A₁ coset has two ground charges of energy 1/4. |
-| 4 · Graded dimensions | Does splitting a label into its charge and oscillator parts give a uniform formula in every sector? | The vacuum formula gives 248 for E₈, 744 for E₈³ and 360 for the D₈³ Niemeier lattice. |
-| 5 · Characters | How do the two charge tori with periods $2\pi L$ and $2\pi L^\star$ recover the respective dual and original lattices? | Check the phase on representatives and recover finite discriminant character orthogonality. |
-
-**Dependency to preserve.** Evenness suffices for the sign construction. Positive definiteness enters the finite-shell argument. Keep both results usable independently of the analytic construction.
+[`main`](https://github.com/borab96/TauCetiRoadmap/tree/main) mirrors the
+[upstream roadmap](https://github.com/TauCetiProject/TauCetiRoadmap).
 
 ---
 
